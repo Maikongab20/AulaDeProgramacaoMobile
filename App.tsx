@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { StyleSheet, Text, View, Button } from 'react-native';
 import { Exercicio } from './src/primeiroExecicio';
 import { IMC } from './src/calculadora';
+import { BlocoDeNotas } from './src/blocoDeNotas';
 
 
 
@@ -10,7 +11,8 @@ export default function App() {
   return (
     <View style={styles.container}>
       {/* <Exercicio /> */}
-      < IMC />
+      {/*< IMC /> */}
+      <BlocoDeNotas />
     </View>
   );
 
